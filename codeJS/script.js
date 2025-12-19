@@ -2,10 +2,10 @@ const userName = document.querySelector(".userName")
 const address = document.querySelector(".address")
 const password = document.querySelector(".password")
 const clear = document.querySelector(".clear")
-const sumbit = document.querySelector(".sumbit")
-console.log(sumbit);
+const submit = document.querySelector(".submit")
+console.log(submit);
 
-sumbit.addEventListener("click", (e)=>{
+submit.addEventListener("click", (e)=>{
     e.preventDefault()
     
     const input= {
