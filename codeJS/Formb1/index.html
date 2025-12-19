@@ -1,40 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-  </head>
-  <body>
-    <form action="">
-      <div
-        style="
-          display: flex;
-          flex-direction: column;
-          max-width: 300px;
-          margin: auto;
-        "
-      >
-        <label >user name</label>
-        <input class="userName" name="userName" type="text" />
-        <label for="">address</label>
-        <input class="address" type="text" />
-         <label for="">phone </label>
-        <input class="phone" type="number" />
-         <label for="">website</label>
-        <input class="website" type="text" />
-        <div style="max-width: 200px; margin: auto; margin-top: 10px">
-          <button class="clear">clear</button>
-          <button class="sumbit">sumbit</button>
-        </div>
-      </div>
-    </form>
-    <p>first name : </p>
-    <p>last name : </p>
-    <p>time zone : </p>
-    <p>website : </p>
-    <p>Phone/skype : </p>
 
-    <script src="./script.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <form class="total" action="">
+    <div class="field">
+      <label>Name :</label>
+      <input class="username" type="text">
+      <p class="err">This is a required field</p>
+    </div>
+    <div class="field">
+      <label>Time-zone :</label>
+      <input class="timezone" type="text">
+      <p class="err">This is a required field</p>
+    </div>
+    <div class="field">
+      <label>Website :</label>
+      <input class="website" type="text">
+      <p class="err">This is a required field</p>
+    </div>
+    <div class="field">
+      <label>Phone :</label>
+      <input class="phone" type="text">
+      <p class="err">This is a required field</p>
+    </div>
+    <div class="xyz">
+      <button class="clear">clear</button>
+      <button class="submit">submit</button>
+    </div>
+  </form>
+  <div class="abcd">
+    <p>Name : </p>
+    <p>Time-zone : </p>
+    <p>Website : </p>
+    <p>Phone : </p>
+  </div>
+  <script src="./script.js"></script>
+</body>
+
 </html>
