@@ -76,3 +76,18 @@ input {
   font-size: 16px;
   font-weight: 400;
 }
+
+.password_field {
+  position: relative;
+}
+
+.icons-eyes {
+  cursor: pointer;
+  display: flex;
+  position: absolute;
+  top: 23px;  
+  right: 5px;
+}
+.icons-eyes .open {
+  display: none;
+}

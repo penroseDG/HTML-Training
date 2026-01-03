@@ -1,47 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Document</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 
 <body>
-  <form class="total" action="">
+  <form class="total">
     <div class="field">
       <label>Name :</label>
-      <input class="username" type="text">
-      <p class="err">This is a required field</p>
+      <input class="username" type="text" />
+      <p class="err">Name must be 4–20 characters</p>
     </div>
+
     <div class="field">
       <label>Time-zone :</label>
-      <input class="timezone" type="text">
-      <p class="err">This is a required field</p>
+      <input class="timezone" type="text" />
+      <p class="err">This field is required</p>
     </div>
+
     <div class="field">
       <label>Website :</label>
-      <input class="website" type="text">
-      <p class="err">This is a required field</p>
+      <input class="website" type="text" />
+      <p class="err">This field is required</p>
     </div>
+
     <div class="field">
       <label>Phone :</label>
-      <input class="phone" type="text">
-      <p class="err">This is a required field</p>
+      <input class="phone" type="text" />
+      <p class="err">This field is required</p>
     </div>
+
+    <div class="field password_field">
+      <label>Password :</label>
+      <input class="password" type="password" />
+      <p class="err">Password must be at least 6 characters</p>
+      <div class="icons-eyes">
+        <i class="fa-solid fa-eye open"></i>
+        <i class="fa-solid fa-eye-slash close"></i>
+      </div>
+    </div>
+
     <div class="xyz">
-      <button class="clear">clear</button>
-      <button class="submit">submit</button>
+      <button class="clear" type="button">clear</button>
+      <button class="submit" type="submit" >submit</button>
     </div>
   </form>
+
   <div class="abcd">
-    <p>Name : </p>
-    <p>Time-zone : </p>
-    <p>Website : </p>
-    <p>Phone : </p>
+    <p>Name :</p>
+    <p>Time-zone :</p>
+    <p>Website :</p>
+    <p>Phone :</p>
+    <p>Password :</p>
   </div>
+
   <script src="./script.js"></script>
 </body>
-
 </html>

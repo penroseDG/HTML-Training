@@ -1,55 +1,62 @@
-const username = document.querySelector(".username");
-const time_zone = document.querySelector(".timezone");
+const userName = document.querySelector(".username");
+const timezone = document.querySelector(".timezone");
 const website = document.querySelector(".website");
 const phone = document.querySelector(".phone");
-const form = document.querySelector("form");
-const clearBtn = document.querySelector(".clear");
-const result = document.querySelector(".abcd");
-const getErr = (input) => {
-    return input.closest(".field").querySelector(".err");
-};
+const password = document.querySelector(".password");
+const close = document.querySelector(".close");
+const open = document.querySelector(".open");
+const clear = document.querySelector(".clear");
+const submit = document.querySelector(".submit");
+const abcd = document.querySelector(".abcd") ;
+const getErr = (input)=>{
+   return input.closest(".field").querySelector(".err") ;
+}
 
-const validate = (input) => {
+const form = document.querySelector(".total") ;
+
+const validate = (input , condition) => {
     const err = getErr(input);
-    input.addEventListener("input", () => {
-        err.style.display = input.value.trim() === "" ? "block" : "none";
-    });
-};
+    err.style.display = condition ? "block" : "none"
+    return condition; 
+}
+form.addEventListener( "submit", (e) =>{
+    e.preventDefault() ; 
 
-[username, time_zone, website, phone].forEach(validate);
-form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    let isValid = true;
-    [username, time_zone, website, phone].forEach((input) => {
-        const err = getErr(input);
-        if (input.value.trim() === "") {
-            err.style.display = "block";
-            isValid = false;
-        } else {
-            err.style.display = "none";
-        }
-    });
-    if (!isValid) return;
-    result.innerHTML = `
-    <p>Name : ${username.value}</p>
-    <p>Time-zone : ${time_zone.value}</p>
-    <p>Website : ${website.value}</p>
-    <p>Phone : ${phone.value}</p>
-  `;
+    const nameValue = userName.value.trim(); 
+    const timezoneValue = timezone.value.trim(); 
+    const websiteValue = website.value.trim(); 
+    const phoneValue = phone.value.trim(); 
+    const passwordValue = password.value.trim(); 
+    
+    
+    
+    abcd.innerHTML = ` 
+        <p>Name : ${nameValue}</p>
+        <p>Time-zone : ${ timezoneValue} </p>
+        <p>Website : ${ websiteValue} </p>
+        <p>Phone : ${ phoneValue} </p>
+        <p>Password : ${ passwordValue } </p>
+    `
 });
 
-clearBtn.addEventListener("click", (e) => {
-    e.preventDefault();
+clear.addEventListener("click"  , (e) => {
 
-    [username, time_zone, website, phone].forEach((input) => {
-        input.value = "";
-        getErr(input).style.display = "none";
-    });
+    userName.value = "";
+    timezone.value = "";
+    website.value = "";
+    phone.value = "";
+    password.value = "";
 
-    result.innerHTML = `
-    <p>Name : </p>
-    <p>Time-zone : </p>
-    <p>Website : </p>
-    <p>Phone : </p>
-  `;
+    abcd.innerHTML = `
+        <p>Name :</p>
+        <p>Time-zone :</p>
+        <p>Website :</p>
+        <p>Phone :</p>
+        <p>Password :</p>
+    `
 });
+
+
+
+
+
