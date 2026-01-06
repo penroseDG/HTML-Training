@@ -14,7 +14,7 @@ body {
 }
 
 .grid {
-  display: grid;
+  display: flex;
   grid-template-columns: 1fr 320px;
   gap: 16px;
 }
